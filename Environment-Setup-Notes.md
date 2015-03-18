@@ -14,5 +14,6 @@ A Python virtual environment is set up in `$WORK/applications/pythonenv`. It can
 
 ## Enzo Setup
 - Enzo setup is relatively painless. No need to use the install script, but follow the [bootcamp instructions](http://enzo-project.org/BootCamp.html) to compile manually from source.
-- Load `hdf5` and other required modules as noted in the install script. 
+- Load `hdf5` and other required modules as noted in the install script.
+- You might need to set environment variables (e.g. `HDF5_DIR`) for hdf5.
 - Run `make machine-tacc-stampede` to use the built-in `Make.mach.tacc-stampede` makefile.
