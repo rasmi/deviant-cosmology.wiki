@@ -37,10 +37,7 @@ cd matplotlib-1.4.3/
 nano extern/qhull/qhull_a.h # modify as described above.
 python setup.py build
 ```
-```
-export LD_PRELOAD=/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_core.so:/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_sequential.so
-```
-- Install `sympy` and `matplotlib` with pip.
+- Install `sympy` with pip.
 - yt installation works fine with pip provided module requirements are loaded/Python dependencies are installed, but update h5py to >= 2.3.1 if working with hdf5 data fails. 
 
 ## Enzo Setup
