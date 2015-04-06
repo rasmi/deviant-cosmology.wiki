@@ -3,9 +3,11 @@ A Python virtual environment is set up in `$WORK/applications/pythonenv`. It can
 
 ### Installation notes:
 - virtualenv installation was tricky without root access. Use `virtualenv.py` and don't try to install anything globally.
-    `wget https://pypi.python.org/packages/source/v/virtualenv/virtualenv-12.0.7.tar.gz`  
-    `tar xzf virtualenv-12.0.7.tar.gz`  
-    `python virtualenv-12.0.7/virtualenv.py pythonenv`  
+```
+wget https://pypi.python.org/packages/source/v/virtualenv/virtualenv-12.0.7.tar.gz
+tar xzf virtualenv-12.0.7.tar.gz
+python virtualenv-12.0.7/virtualenv.py pythonenv
+```
 - Specify Python 2.7 when creating the virtualenv, because Stampede uses 2.6 by default.
 - You can choose to use Stampede's built-in Enthought Python Distribution if you want (use the virtualenv's site packages when available, but fall back to Enthought site packages if something isn't installed. This could lead to version requirement awkwardness when installing new packages, so maybe `--no-site-packages` isn't a bad idea.)
 - Symlink to Stampede's `libpython2.7.so.1.0`:
