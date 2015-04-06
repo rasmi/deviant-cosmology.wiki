@@ -30,7 +30,9 @@ export HDF5_DIR=$TACC_HDF5_DIR
 ```
 - Install `h5py >= 2.3.1`, or whatever yt asks for (pip currently installs `2.4.0`).
 - To pip install matplotlib, you need to run
-    `export LD_PRELOAD=/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_core.so:/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_sequential.so`
+```
+export LD_PRELOAD=/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_core.so:/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_sequential.so
+```
 - Install `sympy` and `matplotlib` with pip.
 - yt installation works fine with pip provided module requirements are loaded/Python dependencies are installed, but update h5py to >= 2.3.1 if working with hdf5 data fails. 
 
