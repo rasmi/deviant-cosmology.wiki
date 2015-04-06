@@ -22,7 +22,7 @@ ln -s /opt/apps/intel13/python/2.7.9/lib/libpython2.7.so.1.0
 export BLAS=/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_core.so 
 export LAPACK=$BLAS
 ```
-- Install `Cython==0.20.1` (later versions [fail](https://groups.google.com/forum/#!topic/dedalus-users/yKpHQC665vM).
+- Install `Cython==0.20.1` (later versions [fail](https://groups.google.com/forum/#!topic/dedalus-users/yKpHQC665vM)).
 - Install h5py >= 2.3.1, or whatever yt asks for.
 - Don't try to install h5py with pip. Run `module swap intel gcc`, export `HDF5_DIR` using `TACC_HDF5_DIR`, and install h5py manually from the h5py.tar.gz and not pip.
 - yt installation works fine with pip provided module requirements are loaded/Python dependencies are installed, but update h5py to >= 2.3.1 if working with hdf5 data fails. 
