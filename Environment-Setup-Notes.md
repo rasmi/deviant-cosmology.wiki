@@ -24,7 +24,11 @@ export LAPACK=$BLAS
 ```
 - Install `Cython==0.20.1` (later versions [fail](https://groups.google.com/forum/#!topic/dedalus-users/yKpHQC665vM)).
 - Install h5py >= 2.3.1, or whatever yt asks for.
-- Don't try to install h5py with pip. Run `module swap intel gcc`, export `HDF5_DIR` using `TACC_HDF5_DIR`, and install h5py manually from the h5py.tar.gz and not pip.
+- Don't try to install h5py with pip. Run `module swap intel gcc`, export `HDF5_DIR` using `TACC_HDF5_DIR`, and install h5py manually from the h5py.tar.gz and not pip. You'll also need to reference `libmkl_intel_lp64.so` and `libiomp5.so`.
+```
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/opt/apps/intel/13/composer_xe_2013.2.146/compiler/lib/intel64/"
+```
 - yt installation works fine with pip provided module requirements are loaded/Python dependencies are installed, but update h5py to >= 2.3.1 if working with hdf5 data fails. 
 
 ## Enzo Setup
