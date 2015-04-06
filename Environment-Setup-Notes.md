@@ -29,7 +29,7 @@ module load hdf5
 export HDF5_DIR=$TACC_HDF5_DIR
 ```
 - Install `h5py >= 2.3.1`, or whatever yt asks for (pip currently installs `2.4.0`).
-- To install matplotlib, you need to download the source and modify `extern/qhull/qhull_a.h` as described [here](http://scipy-user.10969.n7.nabble.com/Building-SciPy-on-Debian-with-Intel-compilers-td1888.html). 
+- To install matplotlib (attempt and fail with pip to at least get dependencies installed), you need to download the source and modify `extern/qhull/qhull_a.h` as described [here](http://scipy-user.10969.n7.nabble.com/Building-SciPy-on-Debian-with-Intel-compilers-td1888.html). 
 ```
 wget https://downloads.sourceforge.net/project/matplotlib/matplotlib/matplotlib-1.4.3/matplotlib-1.4.3.tar.gz
 tar -xzf matplotlib-1.4.3.tar.gz
