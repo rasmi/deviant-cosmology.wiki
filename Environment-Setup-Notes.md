@@ -28,7 +28,8 @@ export LAPACK=$BLAS
 module load hdf5
 export HDF5_DIR=$TACC_HDF5_DIR
 ```
-- Install h5py >= 2.3.1, or whatever yt asks for (pip currently installs 2.4.0).
+- Install `h5py >= 2.3.1`, or whatever yt asks for (pip currently installs `2.4.0`).
+- Install `sympy` and `matplotlib` with pip.
 - yt installation works fine with pip provided module requirements are loaded/Python dependencies are installed, but update h5py to >= 2.3.1 if working with hdf5 data fails. 
 
 ## Enzo Setup
