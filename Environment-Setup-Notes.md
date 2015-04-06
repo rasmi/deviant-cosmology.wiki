@@ -36,6 +36,7 @@ tar -xzf matplotlib-1.4.3.tar.gz
 cd matplotlib-1.4.3/
 nano extern/qhull/qhull_a.h # modify as described above.
 python setup.py build
+python setup.py install
 ```
 - Install `sympy` with pip.
 - yt installation works fine with pip provided module requirements are loaded/Python dependencies are installed, but update h5py to >= 2.3.1 if working with hdf5 data fails. 
