@@ -3,8 +3,16 @@ A Python virtual environment is set up in `$WORK/applications/pythonenv`. It can
 
 ### Installation notes:
 - virtualenv installation was tricky without root access. Use `virtualenv.py` and don't try to install anything globally.
+    `wget https://pypi.python.org/packages/source/v/virtualenv/virtualenv-12.0.7.tar.gz`
+    `tar xzf virtualenv-12.0.7.tar.gz`
+    `python virtualenv-12.0.7/virtualenv.py pythonenv`
 - Specify Python 2.7 when creating the virtualenv, because Stampede uses 2.6 by default.
 - You can choose to use Stampede's built-in Enthought Python Distribution if you want (use the virtualenv's site packages when available, but fall back to Enthought site packages if something isn't installed. This could lead to version requirement awkwardness when installing new packages, so maybe `--no-site-packages` isn't a bad idea.)
+- Symlink to Stampede's `libpython2.7.so.1.0`:
+    `cd ~/.local/lib/`
+    `ln -s /opt/apps/intel13/python/2.7.9/lib/libpython2.7.so.1.0`
+- Edit `.profile` to include `export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:~/.local/lib/"`
+- After having Stampede's Python loaded to run `virtualenv` and set up our `pythonenv`, disable it. Try `pip freeze` -- it should come up empty.
 - When compiling SciPy, use Stampede's MKL lapack/blas libraries:  
     `export BLAS=/opt/apps/intel/13/composer_xe_2013.2.146/mkl/lib/intel64/libmkl_core.so`  
     `export LAPACK=$BLAS`
