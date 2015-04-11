@@ -1,3 +1,5 @@
+See also: [[Resolution comparison|Resolution-Comparison]] at different box sizes.
+---
 Results are for `n=256`, `zstart=50`, timestep `t=0.005` and `HydroMethod=2` for fluid simulations.  
 ## Combined Results
 ![](../blob/master/plots/boxsize/boxsize_combined.png?raw=1)  
