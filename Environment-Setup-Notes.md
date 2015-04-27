@@ -57,9 +57,9 @@ python setup.py install
 - You might need to set environment variables (e.g. `HDF5_DIR`) for hdf5.
 - Run `make machine-tacc-stampede` to use the built-in `Make.mach.tacc-stampede` makefile (name varies depending on enzo version).
 ```
-hg clone https://rasmii@bitbucket.org/rasmii/enzo-dev
 module load hdf5
 export HDF5_DIR=$TACC_HDF5_DIR
+hg clone https://rasmii@bitbucket.org/rasmii/enzo-dev
 cd enzo-dev/
 ./configure 
 cd src/enzo
