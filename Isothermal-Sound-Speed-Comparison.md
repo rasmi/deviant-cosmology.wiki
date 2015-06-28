@@ -1,4 +1,4 @@
-Results are for `zstart=50`, timestep `t=0.005` and `HydroMethod=2` for fluid simulations. Normalized to resolution `n=512` of the particle simulation ([original script](../blob/master/plots/isothermal/isothermal_fluid.py)).
+Results are for `zstart=50`, timestep `t=0.005` and `HydroMethod=2` for fluid simulations. Normalized to resolution `n=512` of the adiabatic fluid simulation ([original script](../blob/master/plots/isothermal/isothermal_fluid.py)).
 ## Combined Results
 ![](../blob/master/plots/isothermal/isothermal_fluid.png?raw=1)
 
