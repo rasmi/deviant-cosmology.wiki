@@ -15,6 +15,11 @@ Results are for `zstart=50`, timestep `t=0.005` and `HydroMethod=2` for fluid si
 
 ## Isothermal Fluid
 
-c<sub>s</sub> = 3 |  c<sub>s</sub> = 10 | c<sub>s</sub> = 30 | c<sub>s</sub> = 100
-:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
-![](../blob/master/plots/projection/isothermal_fluid_n512_cs3_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_n512_cs10_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_n512_cs30_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_n512_cs100_x.png?raw=1)
+### c<sub>s</sub> = 3
+![](../blob/master/plots/projection/isothermal_fluid_n512_cs3_x.png?raw=1)
+### c<sub>s</sub> = 10
+![](../blob/master/plots/projection/isothermal_fluid_n512_cs10_x.png?raw=1)
+### c<sub>s</sub> = 30
+![](../blob/master/plots/projection/isothermal_fluid_n512_cs30_x.png?raw=1)
+### c<sub>s</sub> = 100
+![](../blob/master/plots/projection/isothermal_fluid_n512_cs100_x.png?raw=1)
