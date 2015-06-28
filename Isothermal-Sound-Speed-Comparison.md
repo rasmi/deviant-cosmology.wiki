@@ -1,5 +1,5 @@
 # Power Spectra
-Results are for `zstart=50`,`n=512`, timestep `t=0.005` and `HydroMethod=2` for fluid simulations. Normalized to the adiabatic fluid simulation ([original script](../blob/master/plots/isothermal/isothermal_fluid.py)).
+Results are for `zstart=50`, `n=512`, timestep `t=0.005` and `HydroMethod=2` for fluid simulations. Normalized to the adiabatic fluid simulation ([original script](../blob/master/plots/isothermal/isothermal_fluid.py)).
 ## Combined Results
 ![](../blob/master/plots/isothermal/isothermal_fluid_all.png?raw=1)
 ### Normalized
