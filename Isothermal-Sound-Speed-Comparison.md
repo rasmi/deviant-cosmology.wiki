@@ -2,6 +2,8 @@
 Results are for `zstart=50`, `n=512`, timestep `t=0.005` and `HydroMethod=2` for fluid simulations. Normalized to the adiabatic fluid simulation ([original script](../blob/master/plots/isothermal/isothermal_fluid.py)).
 ## Combined Results
 ![](../blob/master/plots/isothermal/isothermal_fluid_all.png?raw=1)
+### Combined Normalized
+![](../blob/master/plots/isothermal/isothermal_fluid_normalized_combined.png?raw=1)
 ### Normalized to Adiabatic Fluid
 ![](../blob/master/plots/isothermal/isothermal_fluid.png?raw=1)
 ### Normalized to Particle
