@@ -16,6 +16,8 @@ Results are for `zstart=50`, `n=512`, timestep `t=0.005` and `HydroMethod=2` for
 ![](../blob/master/plots/isothermal/isothermal_fluid_low.png?raw=1)
 ### Normalized to Particle
 ![](../blob/master/plots/isothermal/isothermal_fluid_low_normalized_particle.png?raw=1)
+### Combined Normalized
+![](../blob/master/plots/isothermal/isothermal_fluid_low_normalized_combined.png?raw=1)
 
 ## High Sound Speed Results
 ### Normalized to Adiabatic Fluid
