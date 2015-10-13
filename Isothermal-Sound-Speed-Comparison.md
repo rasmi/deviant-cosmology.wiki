@@ -38,23 +38,13 @@ Results are for `zstart=50`, `n=512`, timestep `t=0.005` and `HydroMethod=2` for
 ![](../blob/master/plots/isothermal/isothermal_fluid_high_normalized_particle.png?raw=1)
 
 # Projection Plots
-## Particle
-![](../blob/master/plots/projection/particle_b100_n512_x.png?raw=1)  
-## Adiabatic Fluid
-![](../blob/master/plots/projection/fluid_b100_n512_x.png?raw=1)  
-
-## Isothermal Fluid
-### c<sub>s</sub> = 1
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs1_x.png?raw=1)
-### c<sub>s</sub> = 3
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs3_x.png?raw=1)
-### c<sub>s</sub> = 10
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs10_x.png?raw=1)
-### c<sub>s</sub> = 30
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs30_x.png?raw=1)
-### c<sub>s</sub> = 100
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs100_x.png?raw=1)
-### c<sub>s</sub> = 300
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs300_x.png?raw=1)
-### c<sub>s</sub> = 1000
-![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs1000_x.png?raw=1)
+|Sound Speed| 100 Mpc/h | 200 Mpc/h | 400 Mpc/h|
+|:---------:|:---------:|:---------:|:--------:|
+| Adiabatic | ![](../blob/master/plots/projection/fluid_b100_n512_x.png?raw=1) | ![](../blob/master/plots/projection/fluid_b200_n1024_x.png?raw=1) | ![](../blob/master/plots/projection/fluid_b400_n1024_x.png?raw=1) |
+|c<sub>s</sub> = 1 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs1_x.png?raw=1) | | |
+|c<sub>s</sub> = 3 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs3_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_b200_n1024_cs3_x.png?raw=1) | |
+|c<sub>s</sub> = 10 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs10_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_b200_n1024_cs10_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_b400_n1024_cs10_x.png?raw=1) |
+|c<sub>s</sub> = 30 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs30_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_b200_n1024_cs30_x.png?raw=1) | |
+|c<sub>s</sub> = 100 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs100_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_b200_n1024_cs100_x.png?raw=1) | ![](../blob/master/plots/projection/isothermal_fluid_b400_n1024_cs100_x.png?raw=1) |
+|c<sub>s</sub> = 300 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs300_x.png?raw=1) | | |
+|c<sub>s</sub> = 1000 km/s | ![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs1000_x.png?raw=1) | | |
