@@ -40,6 +40,7 @@ Results are for `zstart=50`, `n=512`, timestep `t=0.005` and `HydroMethod=2` for
 # Projection Plots
 |Sound Speed| 100 Mpc/h | 200 Mpc/h | 400 Mpc/h|
 |:---------:|:---------:|:---------:|:--------:|
+| Particle | [![](../blob/master/plots/projection/particle_b100_n512_x.png?raw=1)](../blob/master/plots/projection/particle_b100_n512_x.png?raw=1) | [![](../blob/master/plots/projection/particle_b200_n1024_x.png?raw=1)](../blob/master/plots/projection/particle_b200_n1024_x.png?raw=1) | [![](../blob/master/plots/projection/particle_b400_n1024_x.png?raw=1)](../blob/master/plots/projection/particle_b400_n1024_x.png?raw=1) |
 | Adiabatic | [![](../blob/master/plots/projection/fluid_b100_n512_x.png?raw=1)](../blob/master/plots/projection/fluid_b100_n512_x.png?raw=1) | [![](../blob/master/plots/projection/fluid_b200_n1024_x.png?raw=1)](../blob/master/plots/projection/fluid_b200_n1024_x.png?raw=1) | [![](../blob/master/plots/projection/fluid_b400_n1024_x.png?raw=1)](../blob/master/plots/projection/fluid_b400_n1024_x.png?raw=1) |
 |c<sub>s</sub> = 1 km/s | [![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs1_x.png?raw=1)](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs1_x.png?raw=1) | | |
 |c<sub>s</sub> = 3 km/s | [![](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs3_x.png?raw=1)](../blob/master/plots/projection/isothermal_fluid_b100_n512_cs3_x.png?raw=1) | [![](../blob/master/plots/projection/isothermal_fluid_b200_n1024_cs3_x.png?raw=1)](../blob/master/plots/projection/isothermal_fluid_b200_n1024_cs3_x.png?raw=1) | |
