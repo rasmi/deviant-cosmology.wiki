@@ -1,0 +1,16 @@
+Resolution = 1024, box size = 200 Mpc/h.
+# Effective Pressure
+|Sound Speed| Normal | Smoothed |
+|:---------:|:---------:|:--------:|
+| Adiabatic | [![](../blob/master/plots/convolution/p_eff_norm.png?raw=1)](../blob/master/plots/convolution/p_eff_norm.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed.png?raw=1) |
+|c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso50.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso50.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso50.png?raw=1) |
+|c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso100.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso100.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso100.png?raw=1) |
+|c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso200.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso200.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso200.png?raw=1) |
+
+# Pressure vs Density
+|Sound Speed| Normal | Smoothed |
+|:---------:|:---------:|:--------:|
+| Adiabatic | [![](../blob/master/plots/convolution/pressure_density.png?raw=1)](../blob/master/plots/convolution/pressure_density.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed.png?raw=1) |
+|c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/pressure_density_iso50.png?raw=1)](../blob/master/plots/convolution/pressure_density_iso50.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed_iso50.png?raw=1) |
+|c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/pressure_density_iso100.png?raw=1)](../blob/master/plots/convolution/pressure_density_iso100.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed_iso100.png?raw=1) |
+|c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/pressure_density_iso200.png?raw=1)](../blob/master/plots/convolution/pressure_density_iso200.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed_iso200.png?raw=1) |
