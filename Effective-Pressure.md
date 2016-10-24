@@ -2,10 +2,10 @@ Resolution = 1024, box size = 200 Mpc/h.
 # Effective Pressure
 |Sound Speed| Normal | Smoothed |
 |:---------:|:---------:|:--------:|
-| Adiabatic | [![](../blob/master/plots/convolution/p_eff_norm.png?raw=1)](../blob/master/plots/convolution/p_eff_norm.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed.png?raw=1) |
-|c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso50.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso50.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso50.png?raw=1) |
-|c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso100.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso100.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso100.png?raw=1) |
-|c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso200.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso200.png?raw=1) | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso200.png?raw=1) |
+| Adiabatic | [![](../blob/master/plots/convolution/p_eff_norm.png?raw=1)](../blob/master/plots/convolution/p_eff_norm.png?raw=1) 1.713 km/s | [![](../blob/master/plots/convolution/p_eff_norm_smoothed.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed.png?raw=1) 9.487 km/s |
+|c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso50.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso50.png?raw=1) 80.54 km/s | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso50.png?raw=1) 44.26 km/s |
+|c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso100.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso100.png?raw=1) 1.848 km/s | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso100.png?raw=1) 66.22 km/s |
+|c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/p_eff_norm_iso200.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_iso200.png?raw=1) 5.81 km/s | [![](../blob/master/plots/convolution/p_eff_norm_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/p_eff_norm_smoothed_iso200.png?raw=1) 63.68 km/s |
 
 # Pressure vs Density
 |Sound Speed| Normal | Smoothed |
