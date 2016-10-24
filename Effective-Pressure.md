@@ -14,3 +14,11 @@ Resolution = 1024, box size = 200 Mpc/h.
 |c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/pressure_density_iso50.png?raw=1)](../blob/master/plots/convolution/pressure_density_iso50.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed_iso50.png?raw=1) |
 |c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/pressure_density_iso100.png?raw=1)](../blob/master/plots/convolution/pressure_density_iso100.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed_iso100.png?raw=1) |
 |c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/pressure_density_iso200.png?raw=1)](../blob/master/plots/convolution/pressure_density_iso200.png?raw=1) | [![](../blob/master/plots/convolution/pressure_density_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/pressure_density_smoothed_iso200.png?raw=1) |
+
+# Computed Sound Speed Distributions
+|Sound Speed| Normal | Smoothed |
+|:---------:|:---------:|:--------:|
+| Adiabatic | [![](../blob/master/plots/convolution/soundspeed.png?raw=1)](../blob/master/plots/convolution/soundspeed.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_smoothed.png?raw=1)](../blob/master/plots/convolution/soundspeed_smoothed.png?raw=1) |
+|c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/soundspeed_iso50.png?raw=1)](../blob/master/plots/convolution/soundspeed_iso50.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/soundspeed_smoothed_iso50.png?raw=1) |
+|c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/soundspeed_iso100.png?raw=1)](../blob/master/plots/convolution/soundspeed_iso100.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/soundspeed_smoothed_iso100.png?raw=1) |
+|c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/soundspeed_iso200.png?raw=1)](../blob/master/plots/convolution/soundspeed_iso200.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/soundspeed_smoothed_iso200.png?raw=1) |
