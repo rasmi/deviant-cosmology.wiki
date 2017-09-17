@@ -24,8 +24,8 @@ Resolution = 1024, box size = 200 Mpc/h.
 |c<sub>s</sub> = 200 km/s | [![](../blob/master/plots/convolution/soundspeed_iso200.png?raw=1)](../blob/master/plots/convolution/soundspeed_iso200.png?raw=1)199.9 km/s | [![](../blob/master/plots/convolution/soundspeed_smoothed_iso200.png?raw=1)](../blob/master/plots/convolution/soundspeed_smoothed_iso200.png?raw=1) 215.7 km/s |
 
 # Effective Sound Speed vs Density
-|Sound Speed| Normal | Smoothed |
-|:---------:|:---------:|:--------:|
+|Sound Speed| Normal | Smoothed | Histogram |
+|:---------:|:---------:|:--------:|:--------:|
 | Adiabatic | [![](../blob/master/plots/convolution/soundspeed_eff_density.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_eff_density_smoothed.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_smoothed.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_eff_density_hist.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_hist.png?raw=1) |
 |c<sub>s</sub> = 50 km/s | [![](../blob/master/plots/convolution/soundspeed_eff_density_iso50.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_iso50.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_eff_density_smoothed_iso50.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_smoothed_iso50.png?raw=1) |
 |c<sub>s</sub> = 100 km/s | [![](../blob/master/plots/convolution/soundspeed_eff_density_iso100.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_iso100.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_eff_density_smoothed_iso100.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_smoothed_iso100.png?raw=1) | [![](../blob/master/plots/convolution/soundspeed_eff_density_hist_iso100.png?raw=1)](../blob/master/plots/convolution/soundspeed_eff_density_hist_iso100.png?raw=1) |
